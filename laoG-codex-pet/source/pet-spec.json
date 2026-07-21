@@ -1,0 +1,35 @@
+{
+  "id": "laoG",
+  "displayName": "laoG",
+  "description": "特立潮头，观波澜澎湃，挫锐解纷。庄敬日强，迎霁月光风，不萦于怀。",
+  "style": "柔和手绘日系 Q 版角色风格，清晰深色轮廓、温暖肤色、简洁平涂与轻微纸张质感。",
+  "identity": [
+    "短黑侧分头发",
+    "超大黑色圆眼",
+    "黑框圆角眼镜",
+    "白色短袖衬衫",
+    "深藏青长裤",
+    "黑色腰带与黑鞋",
+    "左手腕黑色方形手表"
+  ],
+  "atlas": {
+    "columns": 8,
+    "rows": 9,
+    "cellWidth": 192,
+    "cellHeight": 208,
+    "width": 1536,
+    "height": 1872,
+    "format": "RGBA WebP"
+  },
+  "states": [
+    {"row": 0, "id": "idle", "frames": 6},
+    {"row": 1, "id": "running-right", "frames": 8},
+    {"row": 2, "id": "running-left", "frames": 8},
+    {"row": 3, "id": "waving", "frames": 4},
+    {"row": 4, "id": "jumping", "frames": 5},
+    {"row": 5, "id": "failed", "frames": 8},
+    {"row": 6, "id": "waiting", "frames": 6},
+    {"row": 7, "id": "running", "frames": 6},
+    {"row": 8, "id": "review", "frames": 6}
+  ]
+}
